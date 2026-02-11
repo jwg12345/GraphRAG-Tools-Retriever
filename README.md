@@ -30,7 +30,7 @@ graphrag-tools-retriever/
 ├── DataScrapping.ipynb      # 데이터 수집
 ├── GraphBuilder.ipynb       # 그래프 구축
 ├── ToolsRetriever.ipynb     # GraphRAG
-├── .env.example
+├── .env
 └── requirements.txt
 ```
 
